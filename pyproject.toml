@@ -9,6 +9,7 @@ dependencies = [
     "numpy>=1.26",
     "pandas>=2.2",
     "scikit-learn>=1.5",
+    "statsmodels>=0.14",
 ]
 
 [tool.uv]
